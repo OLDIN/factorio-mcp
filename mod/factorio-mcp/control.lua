@@ -24,6 +24,7 @@ require("scripts.commands.personal")
 require("scripts.commands.resources")
 require("scripts.commands.transport")
 require("scripts.commands.job")
+require("scripts.commands.extended")
 
 commands.add_command(
   "factorio-mcp",
