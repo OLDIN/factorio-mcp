@@ -36,6 +36,14 @@ It has two parts:
 | `base_resources_overview` | Resources left on every surface: amount and tiles (wells for oil) per resource |
 | `inspect_transport` | Belts, inserters and pipes around a point: stuck inserters first, items on belts (a sample on a packed bus), fluids in pipes and tanks |
 | `inspect_defenses` | Turrets, walls, gates, mines and radars around a `[gps]` point, a player, or yourself: ammo and flamethrower fluid, power, damage, and the worst problems first (needs mod 0.3.0+) |
+| `evolution_status` | Enemy evolution factor on a surface (total %, time/pollution/spawner breakdown, and biter tier hint) |
+| `find_resource_patches` | Explored patches of a resource across the whole surface, sorted nearest first with `[gps]`, distance, yield or tiles, and nearby enemy count |
+| `power_headroom` | Generator max capacity (kW), current output, headroom, utilization %, and boilers or reactors out of fuel |
+| `inspect_circuits` | Active red and green circuit wire networks, live signals, and connected devices around a `[gps]` point |
+| `inspect_fluid_networks` | Fluid segments around a `[gps]` point: fluid type, volume, capacity, fill %, temperature, and empty storage tanks |
+| `trace_bottleneck` | All machines producing a target item: status breakdown, 1-minute production vs consumption, and `[gps]` examples with missing ingredients |
+| `base_executive_summary` | One-call base overview: research progress, enemy evolution, power headroom, and top stalled recipes |
+| `build_blueprint` | Pure-Python Factorio 2.1 blueprint string encoder (`0eNq...`) for built-in layout templates or custom entity lists |
 
 Large queries (big areas, the whole base) are split over many game ticks, so players do not feel them.
 
